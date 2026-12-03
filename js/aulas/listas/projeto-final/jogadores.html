@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogadores | Jogo da Velha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="caixa caixa-larga">
+        <div class="logo">
+            <span>O</span><span>X</span><span>O</span>
+            <span class="verde">X</span><span class="verde">X</span><span class="verde">X</span>
+            <span></span><span>O</span><span>O</span>
+        </div>
+
+        <h1>Jogadores?</h1>
+
+        <form id="formJogadores">
+            <div class="linha-jogadores">
+                <input type="text" id="jogador1" placeholder="Jogador 1 (X)">
+                <span>X</span>
+                <input type="text" id="jogador2" placeholder="Jogador 2 (O)">
+            </div>
+            <button type="submit" class="botao">Jogar</button>
+        </form>
+
+        <p class="link">Logado como <strong id="nomeLogado"></strong> | <a href="#" id="linkSair">Sair</a></p>
+    </main>
+
+    <script src="js/alerta.js"></script>
+    <script src="js/jogadores.js"></script>
+</body>
+</html>

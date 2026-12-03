@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo | Jogo da Velha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-jogo">
+    <header class="placar">
+        <div>Jogador 1 (X): <span id="nomeJogador1" class="nome"></span> <span id="pontos1" class="pontos">0</span></div>
+        <div class="vez">Vez do jogador: <span id="nomeVez"></span></div>
+        <div>Jogador 2 (O): <span id="nomeJogador2" class="nome"></span> <span id="pontos2" class="pontos">0</span></div>
+    </header>
+
+    <section class="painel">
+        <p>Usuário logado: <strong id="usuarioLogado"></strong></p>
+
+        <label for="dificuldade">Dificuldade:</label>
+        <select id="dificuldade">
+            <option value="facil">Fácil (15s por jogada)</option>
+            <option value="medio">Médio (10s por jogada)</option>
+            <option value="dificil">Difícil (5s por jogada)</option>
+        </select>
+
+        <p class="tempo">Tempo: <span id="tempo">--</span>s</p>
+
+        <div class="controles">
+            <button id="btnPlay" class="botao">Play</button>
+            <button id="btnPause" class="botao">Pause</button>
+            <button id="btnStop" class="botao">Stop</button>
+            <button id="btnSair" class="botao botao-sair">Sair</button>
+        </div>
+
+        <p id="status" class="status">Clique em Play para começar!</p>
+    </section>
+
+    <section class="moldura">
+        <div id="tabuleiro" class="tabuleiro bloqueado">
+            <div class="casa" data-posicao="0"></div>
+            <div class="casa" data-posicao="1"></div>
+            <div class="casa" data-posicao="2"></div>
+            <div class="casa" data-posicao="3"></div>
+            <div class="casa" data-posicao="4"></div>
+            <div class="casa" data-posicao="5"></div>
+            <div class="casa" data-posicao="6"></div>
+            <div class="casa" data-posicao="7"></div>
+            <div class="casa" data-posicao="8"></div>
+        </div>
+    </section>
+
+    <script src="js/alerta.js"></script>
+    <script src="js/jogo.js"></script>
+</body>
+</html>
