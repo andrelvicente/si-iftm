@@ -14,16 +14,17 @@ function fazerLogin(evento) {
     }
 
     var usuarios = carregarUsuarios();
-    var encontrado = false;
+    var encontrado = null;
 
     for (var i = 0; i < usuarios.length; i++) {
-        if (usuarios[i].nome == usuario && usuarios[i].senha == senha) {
-            encontrado = true;
+        var mesmoNome = usuarios[i].nome.toLowerCase() == usuario.toLowerCase();
+        if (mesmoNome && usuarios[i].senha == senha) {
+            encontrado = usuarios[i];
         }
     }
 
-    if (encontrado) {
-        localStorage.setItem("usuarioLogado", usuario);
+    if (encontrado != null) {
+        localStorage.setItem("usuarioLogado", encontrado.nome);
         window.location.href = "jogadores.html";
     } else {
         mostrarAlerta("Usuário ou senha inválidos. Que pena!");
